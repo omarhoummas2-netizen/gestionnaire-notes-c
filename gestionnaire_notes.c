@@ -1,7 +1,7 @@
 /*
  * Gestionnaire de notes / moyenne universitaire
  * Compilation : gcc -Wall -Wextra -o gestionnaire gestionnaire_notes.c
- * Exécution   : ./gestionnaire   (gestionnaire.exe sous Windows)
+ * ExÃ©cution   : ./gestionnaire   (gestionnaire.exe sous Windows)
  */
 #include <stdio.h>
 #include <stdlib.h>
@@ -10,22 +10,22 @@
 #define MAX_MODULES    20
 #define TAILLE_NOM     50
 #define FICHIER        "notes.csv"
-#define POIDS_CONTROLE 0.4f   /* note du module = 40% contrôle + 60% examen */
+#define POIDS_CONTROLE 0.4f   /* note du module = 40% contrÃ´le + 60% examen */
 #define POIDS_EXAMEN   0.6f
-#define NOTE_VALIDATION 10.0f /* en dessous : module à rattraper */
+#define NOTE_VALIDATION 10.0f /* en dessous : module Ã  rattraper */
 
 typedef struct {
     char  nom[TAILLE_NOM];
     float coef;
     float controle;
     float examen;
-    int   saisi;              /* 1 si les notes ont été saisies, 0 sinon */
+    int   saisi;              /* 1 si les notes ont Ã©tÃ© saisies, 0 sinon */
 } Module;
 
-/* ---------- Saisie sécurisée ---------- */
+/* ---------- Saisie sÃ©curisÃ©e ---------- */
 
-/* Lit un réel entre min et max. Le résultat est renvoyé par pointeur
-   (passage par référence) : on écrit dans *valeur. */
+/* Lit un rÃ©el entre min et max. Le rÃ©sultat est renvoyÃ© par pointeur
+   (passage par rÃ©fÃ©rence) : on Ã©crit dans *valeur. */
 void lireReel(const char *invite, float min, float max, float *valeur)
 {
     char buf[64], *fin;
